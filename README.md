@@ -5,20 +5,10 @@
     
     But may I please ask you to follow me in return? Just a click!
 -->
-
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=AA0505&height=120&section=header" alt="header"/> 
-
 <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4500&pause=500&color=AA0505&width=435&lines=Hello%2C+it's+Breno+Pavanelli;Software+Engineer" alt="Software Engineer"/>
 </a>
-
-<!--
-    Your own Terminal GIF can be created here -> https://www.terminalgif.com
--->
-
-<div>
-    <img src="./assets/jarvis-terminal.gif" alt="About Me Terminal GIF"/>
-</div>
 
 ## Main Skills:  
 
