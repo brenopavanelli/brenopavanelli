@@ -17,7 +17,7 @@
 -->
 
 <div>
-    <img src="./assets/jarvis-terminal.gif" alt="About Me Terminal GIF"/>
+    <img src="./assets/jarvis.gif" alt="About Me Terminal GIF"/>
 </div>
 
 ## Main Skills:  
