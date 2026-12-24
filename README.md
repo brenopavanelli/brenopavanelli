@@ -12,6 +12,14 @@
     <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4500&pause=500&color=AA0505&width=435&lines=Hello%2C+it's+Breno+Pavanelli;Software+Engineer" alt="Software Engineer"/>
 </a>
 
+<!--
+    Your own Terminal GIF can be created here -> https://www.terminalgif.com
+-->
+
+<div>
+    <img src="./assets/jarvis-terminal.gif" alt="About Me Terminal GIF"/>
+</div>
+
 ## Main Skills:  
 
 [![My Skills](https://skillicons.dev/icons?i=python,react,js,ts,mongodb,mysql,git,github,aws,cloudflare,docker)](https://skillicons.dev)
